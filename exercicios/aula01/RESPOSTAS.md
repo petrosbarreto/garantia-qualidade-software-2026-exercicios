@@ -76,6 +76,7 @@ Caso 03 | Entrada 5 dias de atraso e valor diário 2.0 | Esperado 10.0 | Testa o
 Caso 04 | Entrada 3 dias de atraso e valor diário 2.5 | Esperado 7.5 | Testa se a função consegue suportar e retornar valores decimais.
 
 Reflexão obrigatória:
+
 Como gestor, caso observasse uma cover de 100% no terminal, eu faria a seguinte pergunta: "Foi realizado algum teste de asserção? Como posso saber se os dados estão sendo processados e retornados como esperado?".
 
 ### Parte D ###
