@@ -1,0 +1,19 @@
+(venv) PS C:\Users\vnroc\OneDrive\Desktop\garantia-qualidade-software-2026-exercicios\exercicios\aula01> python -m pytest --cov=multa --cov-report=term-missing test_multa_ruim.py
+================================================== test session starts ==================================================
+platform win32 -- Python 3.14.7, pytest-9.1.1, pluggy-1.6.0
+rootdir: C:\Users\vnroc\OneDrive\Desktop\garantia-qualidade-software-2026-exercicios\exercicios\aula01
+plugins: cov-7.1.0, mock-3.15.1
+collected 1 item                                                                                                         
+
+test_multa_ruim.py .                                                                                               [100%]
+
+==================================================== tests coverage =====================================================
+____________________________________ coverage: platform win32, python 3.14.7-final-0 ____________________________________
+
+Name       Stmts   Miss  Cover   Missing
+----------------------------------------
+multa.py       4      0   100%
+----------------------------------------
+TOTAL          4      0   100%
+=================================================== 1 passed in 0.18s ===================================================
+(venv) PS C:\Users\vnroc\OneDrive\Desktop\garantia-qualidade-software-2026-exercicios\exercicios\aula01> 

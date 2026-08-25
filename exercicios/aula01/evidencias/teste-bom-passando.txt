@@ -1,0 +1,11 @@
+(venv) PS C:\Users\vnroc\OneDrive\Desktop\garantia-qualidade-software-2026-exercicios\exercicios\aula01> python -m pytest test_multa_bom.py
+================================================== test session starts ==================================================
+platform win32 -- Python 3.14.7, pytest-9.1.1, pluggy-1.6.0
+rootdir: C:\Users\vnroc\OneDrive\Desktop\garantia-qualidade-software-2026-exercicios\exercicios\aula01
+plugins: cov-7.1.0, mock-3.15.1
+collected 1 item                                                                                                         
+
+test_multa_bom.py .                                                                                                [100%]
+
+=================================================== 1 passed in 0.09s ===================================================
+(venv) PS C:\Users\vnroc\OneDrive\Desktop\garantia-qualidade-software-2026-exercicios\exercicios\aula01> 
