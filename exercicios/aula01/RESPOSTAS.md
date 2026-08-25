@@ -49,10 +49,15 @@ Necessidades implícitas do sistema: O sistema não poderá contar multa os dias
 
 ### B3
 As partes interessadas nos requisitos são: O usuário, que consideraria a multa calculada com qualidade se a multa for calculada corretamente e sem cobranças indevidas.
+
 O bibliotecário consideraria a qualidade do cálculo da multa devido a sua automação, dessa maneira não iria ser necessário realizar cálculos manualmente.
+
 A direção consideraria de qualidade uma multa que siga a política da instituição e se incentivasse o usuário a devolver os livros no prazo.
+
 O setor financeiro iria considerar de qualidade uma multa com valores corretos e registrados de maneira confiável para ter um controle financeiro.
+
 A equipe de desenvolvimento iria considerar a qualidade de uma multa sendo ela clara, objetiva e verificável, permitindo implementar e testar o cálculo sem dúvidas.
+
 Um conflito de interesses pode existir entre o usuário e a direção, o usuário pode considerar 2,00R$ ao dia multo alto para uma cobrança, enquanto a direção pode considerar esse valor adequado para incentivar a devolução dos livros na data prevista.
 
 
@@ -75,18 +80,31 @@ Como gestor, caso observasse uma cover de 100% no terminal, eu faria a seguinte 
 
 ### Parte D ###
 
-D1 | QA | Considerado QA pois é uma prática obrigatória no processo de desenvolvimento para prevenção de problemas.
+D1 | QA | Considerado QA pois é uma prática obrigatória no processo de desenvolvimento para prevenção de 
+problemas.
+
 D2 | Teste | Testes pois Pytest executa testes automatizados para detectar possíveis bugs ou defeitos.
+
 D3 | QA | QA pois define que a equipe vai usar uma prática de desenvolvimento durante a criação.
+
 D4 | QA | Validação de requisitos fazem parte de QA.
+
 D5 | Teste | Testes de aceitação entram em testes pois são a última etapa para conseguir a validação de um cliente.
+
 D6 | QA | QA também lida com capacitação das equipes.
+
 D7 | QC | Ruff e mypy são ferramentas que analisam o código em busca de problemas, se enquadra em QC e não Testes pois não verificam o comportamento do código.
+
 D8 | QA | Escolher o ciclo de vida se enquadra em processo, em que QA é o responsável.
+
 D9 | QC | Analisar defeitos encontrados no produto se enquadra em QC pois QC trabalha no produto em si para encontrar defeitos que já ocorreram.
+
 D10 | Teste | Testes exploratórios são técnicas de testes.
+
 D11 | QA | Define um padrão de processo, se encaixando em QA.
+
 D12 | Teste | Verificar o comportamento de uma aplicação entra em testes.
+
 D13 | QC | Se enquadra em QC pois a equipe recebeu um sistema para realizar
 os testes manuais, e não o processo.
 
